@@ -55,7 +55,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/ishaq019/Stock-Prediction-Portal.git](https://github.com/ishaq019/Stock-Prediction-Portal.git)
+git clone [https://github.com/sameerakthar0707/Stock-Prediction-Portal.git](https://github.com/sameerakthar0707/Stock-Prediction-Portal.git)
 cd Stock-Prediction-Portal
 
 ```
